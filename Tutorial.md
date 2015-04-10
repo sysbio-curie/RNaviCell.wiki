@@ -19,10 +19,20 @@ The data file and the R script reproduced here are located in the [examples](htt
 We will assume that the R-NaviCell directory is installed on your machine, with the mandatory R packages [RJSONIO](http://cran.r-project.org/web/packages/RJSONIO/index.html) and [RCurl](http://cran.r-project.org/web/packages/RCurl/index.html) also installed. You should be positionned in the directory examples.
 
 After launching R in this directory, let's load the R-NaviCell code (RJSONIO and RCurl will be loaded automatically):
+
 ``
 source('../R/NaviCell_RC.R')
 ``
+
 Now let's create a NaviCell object:
+
 ``
 navicell <- NaviCell()
 ``
+
+We will load an expression data matrix into R, as a R matrix object. This matrix has 68 genes (as rows) and one column with expression (continuous) values. The gene expression was measured on a prostate cancer cell line anmed DU145).
+
+``
+mat <- as.matrix(read.table('DU145_data.txt', header=T, row.names=1))
+``
+
