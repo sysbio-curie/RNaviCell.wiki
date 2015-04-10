@@ -10,6 +10,9 @@ The NaviCell Web Service can also be used in server mode, to automate the differ
 
 To facilitate the work for developpers and users, we have also created a set of different bindings for NaviCell Web Service in different popular languages. A full implementation for [Python](http://navicell.curie.fr/pages/curie.navicell.html) is available, the R binding (still in development) is presented here, a binding for Java will be initiated soon. 
 
- 
-***
+# Tutorial
+
+In this tuorial, we will use R-NaviCell to send data to the NaviCell server and visualize it on a map of the Cell Cycle using the map staining technique.
+
+The data file and the R script reproduced here are located in the examples directory of the package. 
 
