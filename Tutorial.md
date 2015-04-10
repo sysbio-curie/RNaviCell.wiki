@@ -20,44 +20,44 @@ We will assume that the R-NaviCell directory is installed on your machine, with 
 
 After launching R in this directory, let's load the R-NaviCell code (RJSONIO and RCurl will be loaded automatically):
 
-``
+```
 source('../R/NaviCell_RC.R')
-``
+```
 
 Now let's create a NaviCell object:
 
-``
+```
 navicell <- NaviCell()
-``
+```
 
 We will load an expression data matrix into R, as a R matrix object. This matrix has 68 genes (as rows) and one column with expression (continuous) values. The gene expression was measured on a prostate cancer cell line named DU145.
 
-``
+```
 mat <- as.matrix(read.table('DU145_data.txt', header=T, row.names=1))
-``
+```
 
 Let's create a session with the NaviCell server. This command will automatically launch the default browser on your machine and point it to the Cell Cycle map on the NaviCell web site. Note that supported browsers are Chrome, Firefox and Safari.
 
-``
+```
 navicell$launchBrowser()
-``
+```
 
 The R session and the browser are now linked. Let's send the expression data matrix we just loaded to the map:
 
-``
+```
 navicell$importDatatable("mRNA expression data", "DU145", mat)
-``
+```
 
 Now we will change the default graphical parameters to use values that are more appropriate to visualize our data. This step is optional but usually very useful to facilitate the interpretation of the data on the map. Basically we will instruct the server to create a gradient of red (high expression values) to green (low expression value) with white (middle expression values):
 
-``
+```
 navicell$datatableConfigSwitchSampleTab("DU145", "color")
 navicell$datatableConfigSetStepCount("sample", 'color', 'DU145', 2)
 navicell$datatableConfigSetColorAt("DU145", "sample", 1, 'FFFFFF')
 navicell$datatableConfigSetValueAt("DU145", "color", "sample", 0, -1)
 navicell$datatableConfigSetValueAt("DU145", "color", "sample", 2, 1)
 navicell$datatableConfigApply("DU145", "color")
-``
+```
 
 Let's visualize the data using the map staining technique. Territories around all the elements (proteins, genes, etc.) of the map are now colored according to the expression values associated to each element. With this visualization, it's quick and easy to see with part of the map, i.e. which biological pathways, are associated to high, middle or low expression values.
 
