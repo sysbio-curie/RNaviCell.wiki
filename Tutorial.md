@@ -12,12 +12,12 @@ To facilitate the work for developpers and users, we have also created a set of 
 
 # Tutorial
 
-In this tutorial, we will use R-NaviCell to send data to the NaviCell server and visualize it on a map of the Cell Cycle using the map staining technique. The resulting map will look like this:
-
-
+In this tutorial, we will use R-NaviCell to send data to the NaviCell server and visualize it on a map of the Cell Cycle using the map staining technique. 
 
 The data file and the R script reproduced here are located in the [examples](https://github.com/eb00/R-NaviCell/tree/master/examples) directory of the package. 
 
 We will assume that the R-NaviCell directory is installed on your machine, with the mandatory R packages [RJSONIO](http://cran.r-project.org/web/packages/RJSONIO/index.html) and [RCurl](http://cran.r-project.org/web/packages/RCurl/index.html) also installed. You should be positionned in the directory examples.
 
-
+``
+source('../R/NaviCell_RC.R')
+``
