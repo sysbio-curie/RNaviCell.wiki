@@ -67,3 +67,4 @@ navicell$mapStainingEditorSelectSample('data')
 navicell$mapStainingEditorApply()
 ``
 
+![](https://github.com/eb00/R-NaviCell/blob/master/examples/cc_map_du145.png)
