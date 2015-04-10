@@ -1,1 +1,1 @@
-# Welcome to the R-NaviCell wiki!
+# Welcome to the RNaviCell wiki!
