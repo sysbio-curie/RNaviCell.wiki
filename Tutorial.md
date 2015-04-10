@@ -58,3 +58,12 @@ navicell$datatableConfigSetValueAt("DU145", "color", "sample", 0, -1)
 navicell$datatableConfigSetValueAt("DU145", "color", "sample", 2, 1)
 navicell$datatableConfigApply("DU145", "color")
 ``
+
+Let's visualize the data using the map staining technique. Territories around all the elements (proteins, genes, etc.) of the map are now colored according to the expression values associated to each element. With this visualization, it's quick and easy to see with part of the map, i.e. which biological pathways, are associated to high, middle or low expression values.
+
+``
+navicell$mapStainingEditorSelectDatatable('DU145')
+navicell$mapStainingEditorSelectSample('data')
+navicell$mapStainingEditorApply()
+``
+
