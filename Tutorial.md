@@ -1,6 +1,6 @@
 # Introduction
 
-This is a step-by-step tutorial on how to use R-NaviCell functions.
+This is a step-by-step tutorial on how to use RNaviCell functions.
 
 [NaviCell](https://navicell.curie.fr) is a technology using the Google maps engine (API) for the on-line exploration and analysis of large-scale biological molecular maps. 
 
@@ -14,7 +14,7 @@ To facilitate the work for developpers and users, we have also created a set of 
 
 In this tutorial, we will use RNaviCell to send data to the NaviCell server and visualize it on a map of the Cell Cycle using the map staining technique. 
 
-The data file and the R script reproduced here are located in the [examples](https://github.com/eb00/R-NaviCell/tree/master/examples) directory of the package. 
+The data file and the R script reproduced here are located in the [examples](https://github.com/eb00/RNaviCell/tree/master/examples) directory of the package. 
 
 We will assume that the RNaviCell directory is installed on your machine, with the mandatory R packages [RJSONIO](http://cran.r-project.org/web/packages/RJSONIO/index.html) and [RCurl](http://cran.r-project.org/web/packages/RCurl/index.html) also installed. You should be positionned in the directory examples.
 
@@ -70,7 +70,7 @@ navicell$mapStainingEditorApply()
 
 The resulting map looks like this:
 
-![](https://github.com/eb00/R-NaviCell/blob/master/examples/cc_map_du145.png)
+![](https://github.com/eb00/RNaviCell/blob/master/examples/cc_map_du145.png)
 
 Note that all the commands described in this tutorial are written in the script ``script.R``. You can execute this script directly with the command:
 
