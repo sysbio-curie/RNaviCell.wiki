@@ -30,9 +30,21 @@ Now let's create a NaviCell object:
 navicell <- NaviCell()
 ``
 
-We will load an expression data matrix into R, as a R matrix object. This matrix has 68 genes (as rows) and one column with expression (continuous) values. The gene expression was measured on a prostate cancer cell line anmed DU145).
+We will load an expression data matrix into R, as a R matrix object. This matrix has 68 genes (as rows) and one column with expression (continuous) values. The gene expression was measured on a prostate cancer cell line named DU145).
 
 ``
 mat <- as.matrix(read.table('DU145_data.txt', header=T, row.names=1))
+``
+
+Let's create a session with the NaviCell server. This command will automatically launch the default browser on your machine and point it to the Cell Cycle map on the NaviCell web site. Note that supported browsers are Chrome, Firefox and Safari.
+
+``
+navicell$launchBrowser()
+``
+
+The R session and the browser are now linked. Let's send the expression data matrix we just loaded to the map:
+
+``
+navicell$importDatatable("mRNA expression data", "DU145", mat)
 ``
 
