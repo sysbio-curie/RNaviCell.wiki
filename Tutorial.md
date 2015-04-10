@@ -48,3 +48,13 @@ The R session and the browser are now linked. Let's send the expression data mat
 navicell$importDatatable("mRNA expression data", "DU145", mat)
 ``
 
+Now we will change the default graphical parameters to use values that are more appropriate to visualize our data. This step is optional but usually very useful to facilitate the interpretation of the data on the map. Basically we will instruct the server to create a gradient of red (high expression values) to green (low expression value) with white (middle expression values):
+
+``
+navicell$datatableConfigSwitchSampleTab("DU145", "color")
+navicell$datatableConfigSetStepCount("sample", 'color', 'DU145', 2)
+navicell$datatableConfigSetColorAt("DU145", "sample", 1, 'FFFFFF')
+navicell$datatableConfigSetValueAt("DU145", "color", "sample", 0, -1)
+navicell$datatableConfigSetValueAt("DU145", "color", "sample", 2, 1)
+navicell$datatableConfigApply("DU145", "color")
+``
