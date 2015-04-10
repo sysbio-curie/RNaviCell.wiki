@@ -2,4 +2,10 @@ This is a step-by-step tutorial on how to use R-NaviCell functions.
 
 [NaviCell](https://navicell.curie.fr) is a technology using the Google maps engine (API) for the on-line exploration and analysis of large-scale biological molecular maps. 
 
+[NaviCell Web Service](http://navicell.curie.fr/pages/nav_web_service.html) is an extension of NaviCell for mapping and visualizing various types of high-throughput biological data types, such as gene expression data, copy-number data or mutation data. Users can choose between different types of graphical representations to visualize their data on the molecular maps.
 
+The NaviCell Web Service can also be used in server mode, to automate the different steps of the visualization process. The server can receive REST commands (formatted http POST requests), to load data, choose a datatable and samples, set a given graphical representation, etc. A detailed REST API tutorial and reference manual is [available](http://navicell.curie.fr/doc/NaviCell_REST_API.html).
+
+To facilitate the work for developpers and users, we have also created a set of different bindings for NaviCell Web Service in different popular languages. A full implementation for Python is available, the R binding (still in development) is presented here, a binding for Java will be initiated soon. 
+
+ 
