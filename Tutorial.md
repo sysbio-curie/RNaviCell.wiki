@@ -1,7 +1,8 @@
+# Introduction
+
 This is a step-by-step tutorial on how to use R-NaviCell functions.
 
 [NaviCell](https://navicell.curie.fr) is a technology using the Google maps engine (API) for the on-line exploration and analysis of large-scale biological molecular maps. 
-# Introduction
 
 [NaviCell Web Service](http://navicell.curie.fr/pages/nav_web_service.html) is an extension of NaviCell for mapping and visualizing various types of high-throughput biological data types, such as gene expression data, copy-number data or mutation data. Users can choose between different types of graphical representations to visualize their data on the molecular maps.
 
