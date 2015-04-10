@@ -71,3 +71,9 @@ navicell$mapStainingEditorApply()
 The resulting map looks like this:
 
 ![](https://github.com/eb00/R-NaviCell/blob/master/examples/cc_map_du145.png)
+
+Note that all the commands described in this tutorial are written in the script ``script.R``. You can execute this script directly with the command:
+
+```
+Rscript script.R
+```
