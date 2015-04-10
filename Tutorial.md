@@ -30,7 +30,7 @@ Now let's create a NaviCell object:
 navicell <- NaviCell()
 ``
 
-We will load an expression data matrix into R, as a R matrix object. This matrix has 68 genes (as rows) and one column with expression (continuous) values. The gene expression was measured on a prostate cancer cell line named DU145).
+We will load an expression data matrix into R, as a R matrix object. This matrix has 68 genes (as rows) and one column with expression (continuous) values. The gene expression was measured on a prostate cancer cell line named DU145.
 
 ``
 mat <- as.matrix(read.table('DU145_data.txt', header=T, row.names=1))
@@ -65,6 +65,9 @@ Let's visualize the data using the map staining technique. Territories around al
 navicell$mapStainingEditorSelectDatatable('DU145')
 navicell$mapStainingEditorSelectSample('data')
 navicell$mapStainingEditorApply()
+
 ``
+
+The resulting map looks like this:
 
 ![](https://github.com/eb00/R-NaviCell/blob/master/examples/cc_map_du145.png)
