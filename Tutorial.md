@@ -51,12 +51,12 @@ navicell$importDatatable("mRNA expression data", "DU145", mat)
 Now we will change the default graphical parameters to use values that are more appropriate to visualize our data. This step is optional but usually very useful to facilitate the interpretation of the data on the map. Basically we will instruct the server to create a gradient of red (high expression values) to green (low expression value) with white (middle expression values):
 
 ```
-navicell$datatableConfigSwitchSampleTab("DU145", "color")
-navicell$datatableConfigSetStepCount("sample", 'color', 'DU145', 2)
-navicell$datatableConfigSetColorAt("DU145", "sample", 1, 'FFFFFF')
-navicell$datatableConfigSetValueAt("DU145", "color", "sample", 0, -1)
-navicell$datatableConfigSetValueAt("DU145", "color", "sample", 2, 1)
-navicell$datatableConfigApply("DU145", "color")
+navicell$continuousConfigSwitchSampleTab("DU145", "color")
+navicell$continuousConfigSetStepCount("sample", 'color', 'DU145', 2)
+navicell$continuousConfigSetColorAt("DU145", "sample", 1, 'FFFFFF')
+navicell$continuousConfigSetValueAt("DU145", "color", "sample", 0, -1)
+navicell$continuousConfigSetValueAt("DU145", "color", "sample", 2, 1)
+navicell$continuousConfigApply("DU145", "color")
 ```
 
 Let's visualize the data using the map staining technique. Territories around all the elements (proteins, genes, etc.) of the map are now colored according to the expression values associated to each element. With this visualization, it's quick and easy to see which part of the map, i.e. which biological pathways, are associated to high, middle or low expression values.
