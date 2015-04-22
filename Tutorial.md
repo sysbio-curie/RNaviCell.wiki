@@ -12,12 +12,13 @@ To facilitate the work for developpers and users, we have also created a set of 
 
 # Installation
 
-The package can be installed directly from GitHub with the command `ìnstall_github`` from the ``devtools``R package:
+The package can be installed directly from GitHub with the command ``install_github`` from the ``devtools`` R package:
 
 ```
 library(devtools)
 install_github('eb00/RNaviCell')
 ``` 
+Voilà! Now you're ready to use RNaviCell.
 
 # Tutorial
 
