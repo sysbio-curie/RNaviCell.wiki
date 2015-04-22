@@ -10,6 +10,15 @@ The NaviCell Web Service can also be used in server mode, to automate the differ
 
 To facilitate the work for developpers and users, we have also created a set of different _bindings_ for NaviCell Web Service in different popular languages. A full implementation for [Python](http://navicell.curie.fr/pages/curie.navicell.html) is available, the R binding (still in development) is presented here, a binding for Java will be initiated soon. 
 
+# Installation
+
+The package can be installed directly from GitHub with the command `ìnstall_github`` from the ``devtools``R package:
+
+```
+library(devtools)
+install_github('eb00/RNaviCell')
+``` 
+
 # Tutorial
 
 In this tutorial, we will use RNaviCell to send data to the NaviCell server and visualize it on a map of the Cell Cycle using the map staining technique. 
@@ -18,10 +27,10 @@ The data file and the R script reproduced here are located in the [examples](htt
 
 We will assume that the RNaviCell directory is installed on your machine, with the mandatory R packages [RJSONIO](http://cran.r-project.org/web/packages/RJSONIO/index.html) and [RCurl](http://cran.r-project.org/web/packages/RCurl/index.html) also installed. You should be positionned in the directory examples.
 
-After launching R in this directory, let's load the RNaviCell code (RJSONIO and RCurl will be loaded automatically):
+After launching R in this directory, let's load the RNaviCell package (RJSONIO and RCurl will be loaded automatically):
 
 ```
-source('../R/NaviCell_RC.R')
+library(RNaviCell)
 ```
 
 Now let's create a NaviCell object:
