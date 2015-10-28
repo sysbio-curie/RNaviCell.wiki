@@ -16,7 +16,7 @@ The package can be installed directly from GitHub with the command ``install_git
 
 ```
 library(devtools)
-install_github('eb00/RNaviCell')
+install_github('sysbio-curie/RNaviCell')
 ``` 
 Voilà! Now you're ready to use RNaviCell.
 
