@@ -24,7 +24,7 @@ Voilà! Now you're ready to use RNaviCell.
 
 In this tutorial, we will use RNaviCell to send data to the NaviCell server and visualize it on a map of the Cell Cycle using the map staining technique. 
 
-The data file and the R script reproduced here are located in the [examples](https://github.com/sysbio-curie/RNaviCell/blob/master/inst/exdata/) directory of the package. 
+The data file and the R script reproduced here are located in the [examples](https://github.com/sysbio-curie/RNaviCell/tree/master/inst/extdata) directory of the package. 
 
 We will assume that the RNaviCell directory is installed on your machine, with the mandatory R packages [RJSONIO](http://cran.r-project.org/web/packages/RJSONIO/index.html) and [RCurl](http://cran.r-project.org/web/packages/RCurl/index.html) also installed. You should be positionned in the directory examples.
 
