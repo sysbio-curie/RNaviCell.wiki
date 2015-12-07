@@ -8,7 +8,7 @@ This is a step-by-step tutorial on how to use RNaviCell functions.
 
 The NaviCell Web Service can also be used in server mode, to automate the different steps of the visualization process. The server can receive REST commands (formatted http POST requests), to load data, choose a datatable and samples, set a given graphical representation, etc. A detailed REST API tutorial and reference manual is [available](http://navicell.curie.fr/doc/NaviCell_REST_API.html).
 
-To facilitate the work for developpers and users, we have also created a set of different _bindings_ for NaviCell Web Service in different popular languages. A full implementation for [Python](http://navicell.curie.fr/pages/curie.navicell.html) is available, the R binding (still in development) is presented here, a binding for Java will be initiated soon. 
+To facilitate the work for developpers and users, we have also created a set of different _bindings_ for NaviCell Web Service in different popular languages. A full implementation for [Python](http://navicell.curie.fr/pages/curie.navicell.html) is available, the R binding is presented here, a binding for Java, [JNaviCell](https://github.com/sysbio-curie/JNaviCell) is available on GitHub. 
 
 # Installation
 
@@ -24,7 +24,7 @@ Voilà! Now you're ready to use RNaviCell.
 
 In this tutorial, we will use RNaviCell to send data to the NaviCell server and visualize it on a map of the Cell Cycle using the map staining technique. 
 
-The data file and the R script reproduced here are located in the [examples](https://github.com/eb00/RNaviCell/tree/master/examples) directory of the package. 
+The data file and the R script reproduced here are located in the [examples](https://github.com/sysbio-curie/RNaviCell/inst/exdata/) directory of the package. 
 
 We will assume that the RNaviCell directory is installed on your machine, with the mandatory R packages [RJSONIO](http://cran.r-project.org/web/packages/RJSONIO/index.html) and [RCurl](http://cran.r-project.org/web/packages/RCurl/index.html) also installed. You should be positionned in the directory examples.
 
