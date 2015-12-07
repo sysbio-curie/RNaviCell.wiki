@@ -80,7 +80,7 @@ navicell$mapStainingEditorApply()
 
 The resulting map looks like this:
 
-![](https://github.com/sysbio-curie/RNaviCell/inst/exdata/cc_map_du145.png)
+![](https://github.com/sysbio-curie/RNaviCell/blob/master/inst/exdata/cc_map_du145.png)
 
 Note that all the commands described in this tutorial are written in the script ``script.R``. You can execute this script directly with the command:
 
